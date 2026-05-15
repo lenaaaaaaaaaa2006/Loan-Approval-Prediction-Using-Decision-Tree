@@ -1,4 +1,4 @@
- 🌳 Decision Tree - Loan Approval Prediction
+🌳 Decision Tree - Loan Approval Prediction
  📌 Project Overview
 
 This project is a beginner-friendly Machine Learning application that predicts whether a loan should be approved or rejected using the Decision Tree Algorithm.
